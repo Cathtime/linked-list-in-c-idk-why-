@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_texteditor_FILE /home/jose_berma/texteditor/build/texteditor)
+set(__QT_DEPLOY_TARGET_texteditor_TYPE EXECUTABLE)
